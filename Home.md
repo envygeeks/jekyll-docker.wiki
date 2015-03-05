@@ -17,6 +17,6 @@ docker run --rm -v $(pwd):/srv/jekyll -p 127.0.0.1:4000:4000 \
 ## Building a Deb
 
 ```sh
-docker run --rm -v $(pwd):/srv/jekyll -i -t jekyll/jekyll:ubuntu-stable buildeb
-docker run --rm -v $(pwd):/srv/jekyll -i -t jekyll/jekyll:ubuntu-master buildeb
+docker run --rm -v $(pwd):/srv/jekyll -i \
+  -t jekyll/jekyll:ubuntu-stable buildeb
 ```
