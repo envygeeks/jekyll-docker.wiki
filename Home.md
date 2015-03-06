@@ -11,12 +11,12 @@ script for each distro to build a package (using the great fpm.)
 
 ```sh
 docker run --rm -v $(pwd):/srv/jekyll -p 127.0.0.1:4000:4000 \
-  jekyll/jekyll:ubuntu-stable jekyll s
+  jekyll/jekyll:stable jekyll s
 ```
 
 ## Building a Deb
 
 ```sh
 docker run --rm -v $(pwd):/srv/jekyll -i \
-  -t jekyll/jekyll:ubuntu-stable buildeb
+  -t jekyll/jekyll:stable buildeb
 ```
