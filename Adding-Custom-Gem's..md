@@ -4,7 +4,7 @@ To add custom `gem`'s to your `jekyll` `docker` image you can either use `bundle
 
 ```sh
 docker run --name jekyll -p 127.0.0.1:4000:4000 \
-  -v $(pwd):/srv/jekyll -dt jekyll/jekyll:ubuntu-stable
+  -v $(pwd):/srv/jekyll -dt jekyll/jekyll:stable
 docker exec jekyll bundle install --system
 docker exec jekyll jekyll s
 ```
@@ -13,7 +13,7 @@ docker exec jekyll jekyll s
 
 ```sh
 docker run --name jekyll -p 127.0.0.1:4000:4000 \
-  -v $(pwd):/srv/jekyll -dt jekyll/jekyll:ubuntu-stable
+  -v $(pwd):/srv/jekyll -dt jekyll/jekyll:stable
 docker exec jekyll sudo -u root gem install <mygem>
 docker exec jekyll s
 ```
