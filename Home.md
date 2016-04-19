@@ -13,6 +13,6 @@ You can build our images or any specific tag of an image with `bundle exec docke
 * Fork the current repo; `bundle install`
 * `opts.yml` and `repos/*/opts.yml` hold the versions, and gems.
 * If you are updating to the latest version of Jekyll use the variables.
-* Build all the tags with `bundle exec docker-template build` or a tag `docker-template build repo:tag`
-* Ensure that your intended changes work as they're supposed to and `docker-template build`
-* Ship a pull request if you wish to have it reviewed for all users!
+* Build all the tags with `bundle exec docker-template build`
+* Ensure that your intended changes work as they're supposed to.
+* Ship a pull request if you wish to have it reviewed!
