@@ -11,24 +11,8 @@ You can build our images or any specific tag of an image with `bundle exec docke
 ## Contributing
 
 * Fork the current repo; `bundle install`
-* `opts.yml` and `repos/*/opts.yml` holds the version, gems and most everything.
-* If you are updating to the latest version of Jekyll, the version tables at the top.
-* Build all the tags with `bundle exec docker-template build jekyll` or tag `docker-template build repo:tag`
+* `opts.yml` and `repos/*/opts.yml` hold the versions, and gems.
+* If you are updating to the latest version of Jekyll use the variables.
+* Build all the tags with `bundle exec docker-template build` or a tag `docker-template build repo:tag`
 * Ensure that your intended changes work as they're supposed to and `docker-template build`
 * Ship a pull request if you wish to have it reviewed for all users!
-
-[pygments.rb]: https://github.com/tmm1/pygments.rb
-[jekyll-sitemap]: https://github.com/jekyll/jekyll-sitemap
-[jekyll-coffeescript]: https://github.com/jekyll/jekyll-coffeescript
-[jekyll-sass-converter]: https://github.com/jekyll/jekyll-sass-converter
-[jekyll-redirect-from]: https://github.com/jekyll/jekyll-redirect-from
-[jekyll-mentions]: https://github.com/jekyll/jekyll-mentions
-[jekyll-compose]: https://github.com/jekyll/jekyll-compose
-[jekyll-feed]: https://github.com/jekyll/jekyll-feed
-[rdiscount]: https://github.com/davidfstr/rdiscount
-[redcarpet]: https://github.com/vmg/redcarpet
-[kramdown]: https://github.com/gettalong/kramdown
-[jemoji]: https://github.com/jekyll/jemoji
-[redcloth]: https://github.com/jgarber/redcloth
-[maruku]: https://github.com/bhollis/maruku
-[html-proofer]: https://github.com/gjtorikian/html-proofer
