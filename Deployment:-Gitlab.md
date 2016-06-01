@@ -1,4 +1,4 @@
-Jekyll Docker includes a builder repo with a set of tags that all provide extra stuff like: `bash`, `openssh-client`, `rsync`, and `lftp`.  As well, it excludes some unnecessary stuff like `nginx`.
+Jekyll Docker includes a builder repo with a set of tags that all provide extra stuff like: `bash`, `openssh-client`, `rsync`, and `lftp`.
 
 ## `.gitlab-ci.yml`
 
