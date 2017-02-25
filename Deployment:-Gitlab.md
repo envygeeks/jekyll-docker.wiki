@@ -17,4 +17,4 @@ build and deploy:
     - bye
 ```
 
-Don't forgot to configure Secret Variable `LFTP_CONNECT_URL` in your project settings like this: `sftp://user:password@ftp.example.com` You can also use other protocols supported by `lftp`, or use other tools like `rsync` (which supports SSH.)
+Don't forget to configure Secret Variable `LFTP_CONNECT_URL` in your project settings like this: `sftp://user:password@ftp.example.com` You can also use other protocols supported by `lftp`, or use other tools like `rsync` (which supports SSH.)
