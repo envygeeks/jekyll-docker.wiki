@@ -4,7 +4,7 @@ It should be relatively easy to run Jekyll Docker as long as you have Docker of 
 
 ```sh
 docker run --rm --label=jekyll --volume=$(pwd):/srv/jekyll \
-  -it -p 127.0.0.1:4000:4000 jekyll/jekyll
+  -it -p 127.0.0.1:4000:4000 jekyll/jekyll jekyll serve
 ```
 
 ## On Docker-Machine / Docker-Toolbox
@@ -12,7 +12,7 @@ docker run --rm --label=jekyll --volume=$(pwd):/srv/jekyll \
 ```sh
 docker run --rm --label=jekyll --volume=$(pwd):/srv/jekyll \
   -it -p $(docker-machine ip `docker-machine active`):4000:4000 \
-    jekyll/jekyll
+    jekyll/jekyll jekyll serve
 ```
 
 ## Caveats
